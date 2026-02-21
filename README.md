@@ -138,10 +138,10 @@ The application will open automatically in your browser.
 ## 📸 Screenshots
 
 ### 📊 Dashboard
-![Dashboard](assets/dashboard.png)
+![Dashboard](assets/Dashboard.png)
 
 ### 🏆 Candidate Ranking
-![Ranking](assets/ranking.png)
+![Ranking](assets/Ranking.png)
 
 ### 📉 Skill Gap Analysis
 ![Skill Gap](assets/skill_gap.png)
