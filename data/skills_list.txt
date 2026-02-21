@@ -1,0 +1,26 @@
+python
+java
+c++
+html
+css
+javascript
+react
+node
+sql
+mysql
+mongodb
+pandas
+numpy
+machine learning
+deep learning
+data analysis
+flask
+django
+excel
+communication
+leadership
+teamwork
+data science
+tensorflow
+pytorch
+nlp

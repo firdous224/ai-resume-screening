@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+data/resumes/
+data/cleaned_text/
+data/extracted_text/
+*.csv
