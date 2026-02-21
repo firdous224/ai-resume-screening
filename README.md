@@ -133,6 +133,19 @@ The application will open automatically in your browser.
 
 ---
 
+---
+
+## 📸 Screenshots
+
+### 📊 Dashboard
+![Dashboard](assets/dashboard.png)
+
+### 🏆 Candidate Ranking
+![Ranking](assets/ranking.png)
+
+### 📉 Skill Gap Analysis
+![Skill Gap](assets/skill_gap.png)
+
 ## 👨‍💻 Author
 
 Firdous Banglewale
